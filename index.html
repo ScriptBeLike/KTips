@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KTips | Jungle Masterclass by Kairi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ml-gold: #ffcc00;
+            --ml-blue: #00d2ff;
+            --ml-purple: #9d50bb;
+            --dark-bg: #0a0a0c;
+        }
+        body {
+            background-color: var(--dark-bg);
+            color: #e0e0e0;
+            font-family: 'Rajdhani', sans-serif;
+            overflow-x: hidden;
+        }
+        .orbitron { font-family: 'Orbitron', sans-serif; }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-text {
+            text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+        }
+        .jungle-gradient {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+        }
+        .kairi-card {
+            border-left: 4px solid var(--ml-gold);
+            transition: all 0.3s ease;
+        }
+        .kairi-card:hover {
+            transform: translateX(10px);
+            background: rgba(255, 204, 0, 0.05);
+        }
+        .btn-retri {
+            background: linear-gradient(to right, #8e2de2, #4a00e0);
+            box-shadow: 0 0 15px rgba(142, 45, 226, 0.4);
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0c; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--ml-gold); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1614850523296-e84e09ad82c2?auto=format&fit=crop&q=80" class="w-full h-full object-cover opacity-20 scale-110 blur-sm" alt="Background">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/80 to-[#0a0a0c]"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4">
+            <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/02aa6f8d-3ac2-49ee-8e4e-c817641c81b7/dg1joku-298a3207-39a0-465a-a9f3-61c625fbea96.png/v1/fill/w_937,h_852/role_ml_06_by_morphysss_dg1joku-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE2NCIsInBhdGgiOiJcL2ZcLzAyYWE2ZjhkLTNhYzItNDllZS04ZTRlLWM4MTc2NDFjODFiN1wvZGcxam9rdS0yOThhMzIwNy0zOWEwLTQ2NWEtYTlmMy02MWM2MjVmYmVhOTYucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.guPRFgnYvUCcHJBbu-EQsgs0jHfn3pS413TdiIJllvk" 
+                 alt="Jungle Logo" class="w-32 mx-auto mb-6 floating">
+            <h1 class="orbitron text-6xl md:text-8xl font-black italic tracking-tighter text-white mb-2">
+                K<span class="text-[#ffcc00]">TIPS</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-light tracking-widest text-blue-400 uppercase mb-8">The Definitive Jungle Macro & Micro Guide</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#guide" class="px-8 py-3 bg-[#ffcc00] text-black font-bold orbitron rounded-full hover:scale-105 transition transform">ACCESS MASTERCLASS</a>
+                <a href="#kairi" class="px-8 py-3 border border-white/20 text-white font-bold orbitron rounded-full hover:bg-white/10 transition">MEET THE SENSEI</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kairi Intro -->
+    <section id="kairi" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="glass rounded-3xl p-8 flex flex-col md:flex-row items-center gap-10">
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden border-4 border-[#ffcc00] shrink-0 rotate-3">
+                <img src="https://i.pinimg.com/originals/57/7c/b3/577cb379091735c4248375eaa13ce254.jpg" alt="Kairi" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <h2 class="orbitron text-4xl font-bold text-white mb-4">"The Jungle is your Domain."</h2>
+                <p class="text-2xl text-yellow-500 font-bold mb-4">A Message from Kairi</p>
+                <p class="text-lg leading-relaxed text-gray-300 italic">
+                    "Being a Jungler isn't just about farming. It's about being the heartbeat of the team. You decide when we win, where we fight, and how the enemy loses their hope. If you want to play like a pro, you must stop following and start leading. Let me show you the path."
+                </p>
+                <div class="mt-6 flex gap-4">
+                    <span class="px-4 py-1 bg-white/10 rounded text-sm font-bold text-blue-400">#WORLDCLASS</span>
+                    <span class="px-4 py-1 bg-white/10 rounded text-sm font-bold text-purple-400">#JUNGLEKING</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Guide -->
+    <main id="guide" class="py-10 px-6 max-w-7xl mx-auto">
+        
+        <!-- Core Traits -->
+        <div class="grid md:grid-cols-3 gap-6 mb-20">
+            <div class="glass p-6 rounded-xl border-t-4 border-blue-500">
+                <h3 class="orbitron text-xl font-bold mb-2">CONFIDENCE</h3>
+                <p class="text-gray-400">Never hesitate. A split-second delay in Retribution means a lost objective. Trust your fingers.</p>
+            </div>
+            <div class="glass p-6 rounded-xl border-t-4 border-yellow-500">
+                <h3 class="orbitron text-xl font-bold mb-2">INTELLECT</h3>
+                <p class="text-gray-400">Predict the enemy's rotation. If they are at Red, you take their Blue. Play 2D chess on a 3D map.</p>
+            </div>
+            <div class="glass p-6 rounded-xl border-t-4 border-red-500">
+                <h3 class="orbitron text-xl font-bold mb-2">REFLEXES</h3>
+                <p class="text-gray-400">Lightning-quick combos. You don't just kill; you delete before they can press Flicker.</p>
+            </div>
+        </div>
+
+        <!-- Section 1: The Draft -->
+        <div class="mb-20">
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-px bg-white/20 flex-1"></div>
+                <h2 class="orbitron text-3xl font-bold text-white tracking-widest uppercase">Phase 01: The Draft</h2>
+                <div class="h-px bg-white/20 flex-1"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="space-y-6">
+                    <div class="kairi-card p-6 glass rounded-r-xl">
+                        <h4 class="text-[#ffcc00] font-bold text-xl mb-2">Master Your Hero</h4>
+                        <p class="text-gray-300">Fluidity is key. Whether it's a High Damage Assassin (Ling, Fanny, Helcurt) or a Utility Tank (Fredrinn, Akai), you must play them as an extension of your own body.</p>
+                    </div>
+                    <div class="kairi-card p-6 glass rounded-r-xl">
+                        <h4 class="text-[#ffcc00] font-bold text-xl mb-2">Counter Pick Mastery</h4>
+                        <p class="text-gray-300">Don't just pick your favorite. Pick their nightmare. If they have squishies, go Assassin. If they have high burst, go Tank Jungle.</p>
+                    </div>
+                    <ul class="list-disc list-inside space-y-2 text-gray-400 pl-4">
+                        <li>Ban meta threats (Nolan, Tigreal, etc.)</li>
+                        <li>Prioritize high-winrate picks</li>
+                        <li>Ask for the last pick to adjust</li>
+                    </ul>
+                </div>
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-yellow-600 to-blue-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                    <div class="relative bg-black rounded-2xl p-4 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80" alt="Draft" class="rounded-xl grayscale hover:grayscale-0 transition duration-500">
+                        <p class="text-center mt-4 orbitron text-xs tracking-widest text-gray-500">VICTORY BEGINS AT THE DRAFT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2: Retribution Mastery -->
+        <div class="mb-20">
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-px bg-white/20 flex-1"></div>
+                <h2 class="orbitron text-3xl font-bold text-white tracking-widest uppercase">Phase 02: Retri Arts</h2>
+                <div class="h-px bg-white/20 flex-1"></div>
+            </div>
+            <div class="bg-gradient-to-r from-indigo-900/20 to-purple-900/20 p-8 rounded-3xl border border-purple-500/30">
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="p-4 bg-blue-900/20 rounded-xl border border-blue-500/50 text-center">
+                        <h5 class="font-bold text-blue-400">ICE RETRI</h5>
+                        <p class="text-sm text-gray-400">Steal Move Speed. Perfect for chasing or kiting.</p>
+                    </div>
+                    <div class="p-4 bg-red-900/20 rounded-xl border border-red-500/50 text-center">
+                        <h5 class="font-bold text-red-400">FLAME RETRI</h5>
+                        <p class="text-sm text-gray-400">Steal Attack Power. Use against high damage carries.</p>
+                    </div>
+                    <div class="p-4 bg-purple-900/20 rounded-xl border border-purple-500/50 text-center">
+                        <h5 class="font-bold text-purple-400">BLOODY RETRI</h5>
+                        <p class="text-sm text-gray-400">Steal HP. Essential for Tank Junglers.</p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="orbitron text-xl font-bold text-white">The Golden Rules of Smite:</h4>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3 glass p-4 rounded-lg">
+                            <span class="text-yellow-500 font-black">01</span>
+                            <p class="text-sm">Reserve Retri for objectives. Never waste it on a simple creep if a Turtle is spawning in 10s.</p>
+                        </div>
+                        <div class="flex items-start gap-3 glass p-4 rounded-lg">
+                            <span class="text-yellow-500 font-black">02</span>
+                            <p class="text-sm">Calculated Burst. Combine your highest damage skill (e.g., Gusion's 2nd, Martis' Ult) with Retribution for the secure.</p>
+                        </div>
+                        <div class="flex items-start gap-3 glass p-4 rounded-lg">
+                            <span class="text-yellow-500 font-black">03</span>
+                            <p class="text-sm">Don't panic. If the enemy is zoning you, wait for the HP to hit the "Retri Threshold" before diving in.</p>
+                        </div>
+                        <div class="flex items-start gap-3 glass p-4 rounded-lg">
+                            <span class="text-yellow-500 font-black">04</span>
+                            <p class="text-sm">Lithowanderer is life. Securing the early Litho gives you the vision and level 4 advantage you need to snowball.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: Rotation & Map Awareness -->
+        <div class="mb-20">
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-px bg-white/20 flex-1"></div>
+                <h2 class="orbitron text-3xl font-bold text-white tracking-widest uppercase">Phase 03: The Hunt</h2>
+                <div class="h-px bg-white/20 flex-1"></div>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="glass p-6 rounded-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                        </div>
+                        <h4 class="orbitron text-xl font-bold text-blue-400 mb-4">Macro: Map Presence</h4>
+                        <p class="text-gray-300 leading-relaxed mb-4">
+                            Glance at the minimap every 3 seconds. See a solo marksman? Gank. See the enemy jungler at the bottom lane? Steal their top buffs. Map awareness isn't just seeing—it's acting.
+                        </p>
+                        <div class="flex gap-4 border-t border-white/10 pt-4">
+                            <div class="text-center">
+                                <span class="block font-bold text-white">RED BUFF</span>
+                                <span class="text-xs text-gray-500">Damage/Slow</span>
+                            </div>
+                            <div class="text-center border-l border-white/10 pl-4">
+                                <span class="block font-bold text-white">BLUE BUFF</span>
+                                <span class="text-xs text-gray-500">CDR/Energy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass p-6 rounded-2xl">
+                        <h4 class="orbitron text-xl font-bold text-red-400 mb-4">Micro: The Execution</h4>
+                        <p class="text-gray-300 mb-4">You must be deadly. When you visit a lane, you don't just "show up." You come for the head. Kill them or force a recall. Every second they spend in the fountain is a second your team gets ahead.</p>
+                        <div class="bg-black/40 p-4 rounded-xl font-mono text-sm text-yellow-500 border-l-2 border-yellow-500">
+                            > Target Level 4 by 1:30 min<br>
+                            > Gank Gold Lane at 2:00 min<br>
+                            > First Turtle at 2:00 min (Prioritize!)
+                        </div>
+                    </div>
+                </div>
+                <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <h4 class="orbitron text-xl font-bold text-[#ffcc00] mb-6 underline underline-offset-8">QUICK COMMS</h4>
+                        <div class="space-y-4">
+                            <button class="w-full text-left p-3 bg-white/5 rounded border border-white/10 hover:border-yellow-500 transition">"Request Backup for Lord!"</button>
+                            <button class="w-full text-left p-3 bg-white/5 rounded border border-white/10 hover:border-yellow-500 transition">"Initiate Retreat (Wait for Turtle!)"</button>
+                            <button class="w-full text-left p-3 bg-white/5 rounded border border-white/10 hover:border-yellow-500 transition">"Focus on the Marksman!"</button>
+                            <button class="w-full text-left p-3 bg-white/5 rounded border border-white/10 hover:border-yellow-500 transition">"Enemy Jungler Missing!"</button>
+                        </div>
+                    </div>
+                    <div class="mt-10 p-4 bg-yellow-500/10 rounded-lg text-sm italic text-yellow-200">
+                        "Communication is the difference between a solo player and a Champion."
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4: Motivation -->
+        <section class="py-20 text-center">
+            <h2 class="orbitron text-5xl font-black mb-6 text-white glow-text italic">BECOME THE CORE</h2>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto mb-10">
+                The path of the jungler is lonely. You will be blamed for losses, but you will be the reason for victories. Rise above the noise. Carry the weight. Carry the team.
+            </p>
+            <div class="inline-block p-[2px] rounded-full bg-gradient-to-r from-yellow-400 via-red-500 to-purple-600">
+                <div class="px-10 py-4 bg-black rounded-full text-white font-bold orbitron text-xl">
+                    WIN THE GAME NOW
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-white/10 text-center text-gray-500">
+        <div class="flex justify-center gap-6 mb-4">
+            <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/02aa6f8d-3ac2-49ee-8e4e-c817641c81b7/dg1joku-298a3207-39a0-465a-a9f3-61c625fbea96.png/v1/fill/w_937,h_852/role_ml_06_by_morphysss_dg1joku-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE2NCIsInBhdGgiOiJcL2ZcLzAyYWE2ZjhkLTNhYzItNDllZS04ZTRlLWM4MTc2NDFjODFiN1wvZGcxam9rdS0yOThhMzIwNy0zOWEwLTQ2NWEtYTlmMy02MWM2MjVmYmVhOTYucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.guPRFgnYvUCcHJBbu-EQsgs0jHfn3pS413TdiIJllvk" alt="Jungle Icon" class="h-8 opacity-50">
+        </div>
+        <p class="orbitron text-xs tracking-[0.5em]">&copy; 2024 KTIPS | MASTERCLASS BY KAIRI</p>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
